@@ -28,7 +28,27 @@
 - Setup twitter wall at location (follow #jscc tag?)
 
 **Start of the event**
+- Announce sponsors
+- Announce organizational things
+  - Any special requirements for the location?
+  - Where are the restrooms?
+  - Where can you get something to drink?
+  - When/what is there for lunch/dinner?
+  - What rooms can we use?
 - Announce evening activities (party, board games, etc.) and add them to the schedule
+- Announce notes repository and make people aware they may share
+- Start the market place!
+
+**Closing**
+- Thank all the sponsors and participants
+- Ask for feedback!
+- Make people aware of the notes repository again and let them link their blog posts etc.
+- Make people aware they can join and help for the next year as well
+
+**After the event**
+- Collect the feedback from all channels
+- Schedule a retrospective
+- Create issues what to do better next time, update this Wiki page
 
 **General considerations**
 - Having a microphone at the location would help
