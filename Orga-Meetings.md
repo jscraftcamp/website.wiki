@@ -1,5 +1,3 @@
-# Orga-Meetings
-
 We have a video conference meeting scheduled every Monday at 20:00 CET (Berlin). Ask @wolframkriesing for an invite to the Hangout in the JSCraftCamp slack channel.
 
 ## Basic agenda for orga meetings
