@@ -1,0 +1,8 @@
+1. General outline done (⏲ 5 months before the event)
+2. Promote event and finalize sponsors (⏲ 2,5 - 3 months before the event)
+3. Open Registration (⏲ 2 months before the event)
+4. Start event/location prep (⏲ 6 weeks before the event)
+5. Long running orders done (t-shirts) (⏲ 4 weeks before the event)
+6. Last minute preparations (⏲ 1 day before the event)
+7. Recover, Recap and Review (⏲ 1 month after the event)
+8. Start organizing next year (⏲ About half a year before next event should start)
